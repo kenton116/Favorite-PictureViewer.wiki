@@ -2,7 +2,7 @@
 
 画像をWebページ上に管理できるサービスです。
 
-※このページは[この](https://kenton116.Favorite-PictureViewer/)ページと同じ内容です。
+※このページは[この](https://kenton116.github.io/Favorite-PictureViewer/)ページと同じ内容です。
 
 ## 目次
 - [概要](#概要)
