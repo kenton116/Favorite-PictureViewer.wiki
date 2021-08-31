@@ -1,4 +1,4 @@
-# [Favorite PictureViewer - How to play -](https://kenton116.github.io/Favorite-PictureViewer/main.html)
+# [Favorite PictureViewer 使い方](https://kenton116.github.io/Favorite-PictureViewer/main.html)
 ウェブで世界旅行 - 遊び方 -
 
 ## STEP 1 - 画像を追加 -
